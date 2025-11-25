@@ -1,7 +1,8 @@
 name: curso_dart_udemy
 description: A sample command-line application.
 version: 1.0.0
-# repository: https://github.com/my_org/my_repo
+repository: https://github.com/ivanmilkbr/curso_dart_udemy
+# repositorio curso https://github.com/LukGaming/curso_dart_udemy
 
 environment:
   sdk: ^3.8.2
